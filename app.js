@@ -7,7 +7,7 @@ const API_BASE_URL = window.location.hostname === 'localhost'
     : 'https://YOUR_RENDER_BACKEND_URL_HERE/api';
 
 // Helpful links (update these after deployment)
-const GITHUB_REPO_URL = 'https://YOUR_GITHUB_REPOSITORY_URL_HERE';
+const GITHUB_REPO_URL = 'https://github.com/Klouno123/paws-and-tails.git';
 const RENDER_SERVICE_URL = 'https://YOUR_RENDER_BACKEND_URL_HERE';
 const NETLIFY_SITE_URL = 'https://YOUR_NETLIFY_FRONTEND_URL_HERE';
 
